@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Başlıksız238_20261213004328" src="https://github.com/user-attachments/assets/6d41a91a-2241-42f6-bd30-df65dc600365" />
+<img width="1000" height="1080" alt="Başlıksız238_20261213004328" src="https://github.com/user-attachments/assets/6d41a91a-2241-42f6-bd30-df65dc600365" />
 
 # 𝚂𝚕𝚘𝚝𝚑
 *𝚗𝚘𝚞𝚗 /𝚜𝚕ɔːθ/*
