@@ -8,5 +8,5 @@
 
 <img width="500" height="400" alt="Başlıksız238_20261213004653" src="https://github.com/user-attachments/assets/341a1743-bb7b-4dbe-bb81-5c469a558d80" />
 <p align="left">
- $\color{#FFCCDA}{꒰ঌ ໒꒱}$ <a href="https://lastgoodby3.atabook.org/">ATABOOK</a>$\color{#FFCCDA}{୨ৎ୨ৎ୨ৎ}$ <a href="https://squid0lvbe3.straw.page">STRAWPAGE< /p 
+ $\color{#FFCCDA}{꒰ঌ ໒꒱}$ <a href="https://lastgoodby3.atabook.org/">ATABOOK</a> $\color{#FFCCDA}{୨ৎ୨ৎ୨ৎ}$ <a href="https://squid0lvbe3.straw.page">STRAWPAGE</a>
 
